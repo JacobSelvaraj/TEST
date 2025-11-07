@@ -1,0 +1,11 @@
+streamlit>=1.32
+pandas>=2.1
+numpy>=1.24
+requests>=2.31
+python-dotenv>=1.0
+plotly>=5.18
+wordcloud>=1.9
+streamlit-plotly-events>=0.0.6
+streamlit-autorefresh>=0.0.1
+kaleido>=0.2.1
+pillow>=10.0
